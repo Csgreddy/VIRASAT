@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Virasat-Namma Guide</string>
+    <string name="discovery_title">Virasat - Site Discovery</string>
+    <string name="scan_title">Scan Heritage QR</string>
+    <string name="info_title">Site Details</string>
+    <string name="history_label">History / ಇತಿಹಾಸ</string>
+    <string name="hidden_fact_label">✨ Hidden Fact / ಗುಪ್ತ ಸತ್ಯ</string>
+    <string name="play_audio">Play Audio Guide</string>
+    <string name="pause_audio">Pause Audio Guide</string>
+    <string name="check_in_button">Check-in to Unlock Hidden Fact</string>
+    <string name="visited_status">Visited ✓ - site added to your Passport</string>
+    <string name="scan_instruction">Center the Heritage QR code in the frame</string>
+    <string name="unknown_qr_error">Unknown QR Code: %1$s</string>
+    <string name="check_in_success">Site added to Travel Passport!</string>
+    <string name="camera_permission_msg">Camera permission is required to scan QR codes</string>
+    <string name="nearby_sites_header">Historical sites near you (Simulated)</string>
+    <string name="back_desc">Back</string>
+</resources>
